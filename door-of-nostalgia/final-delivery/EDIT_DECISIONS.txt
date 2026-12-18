@@ -1,0 +1,22 @@
+DOOR OF NOSTALGIA (باب الحنين) — EDIT DECISION LIST
+Timeline: 720x1280, 24 fps. All cuts are hard cuts on action with 0.3s audio bridges.
+Total film runtime (clean cut): 59.9s. Film cut v1 adds a 3.5s title hold: 63.3s.
+
+#  Shot  Source take                              In    Out   Timeline  Notes
+1  S01   approved/shot01-original.mp4 (approved)  0.0   4.0   00.0-04.0 Preserved exactly as delivered; right foot planted at end
+2  S02   shot02-reveal-from-behind.mp4            0.0   4.0   04.0-08.0 Footfall matched at cut; audio reinforced (quiet take)
+3  S03   shot03-identity-gate-profile.mp4         0.0   4.0   08.0-12.0 Identity gate passed
+4  S04   shot04-the-anomaly.mp4                   0.0   4.0   12.0-16.0 Hand rise leads into S05; slowing steps + hum decay in mix
+5  S05   shot05-three-knocks.mp4                  0.0   4.0   16.0-20.0 Three knocks at 0.75/1.71/2.61s (source timing)
+6  S06   shot06-eyes-of-wonder.mp4                0.0   4.0   20.0-24.0 Hinge J-cut under tail; amber reflection grows
+7  S07R  shot07r-fx.mp4 (regen + jamb-shadow FX) 0.0   4.6   24.0-28.6 Tail trimmed on action at end composition; print swap occluded by tracked jamb shadow ~27.5-28.1s timeline (3.5-4.1s source). Original regen take preserved unaltered in shots/
+8  S08   shot08-the-world-remembered.mp4          0.0   4.0   28.6-32.6 Arc rear to profile
+9  S09   shot09-childhood-detail.mp4              0.0   3.2   32.6-35.8 Tail stillness trimmed on action after marble settle
+10 S10   shot10-nostalgia.mp4                     0.0   8.0   35.8-43.8 Emotional hold, full take
+11 S11   shot11-beyond-both-worlds.mp4            0.0   8.0   43.8-51.8 Full take; village ambience recedes into studio
+12 S12   shot12-book-of-time.mp4                  0.0   8.0   51.8-59.8 Full take; fade to black 58.6-59.8
+-- Title (film-cut-v1 only)                       --    3.5   59.8-63.3 Closing line + brand + credit, fade in/out, silence
+
+GRADE: global gentle unify only (contrast 1.03, saturation 1.05); native per-shot color preserved (cyan lab / warm village / restrained studio).
+SOUND: generated clip stems gain-balanced with 0.3s crossfade bridges; designed reinforcement: lab hum bed (decays S04-S05), footstep taps (S02, S04 slowing, S07R dirt, S11 dirt-to-floor), hinge creak (S07R opening), village wind bed + S06 birds loop (S07R-S11), studio room tone (S12). No music. No voiceover (owner voice not provided; closing line carried as title text). Kom-El-Nour-V11B-Film.mp3 excluded entirely per owner instruction.
+MASTER: loudnorm two-pass toward -14 LUFS / -1 dBTP aim. Measured final: clean-cut -15.2 LUFS, TP -1.18 dBTP; film-cut-v1 -15.2 LUFS, TP -1.45 dBTP (dynamic normalization; reported as measured).
