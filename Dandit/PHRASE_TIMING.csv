@@ -1,0 +1,133 @@
+phrase,start_s,end_s,timecode,text,method
+1,0.36,1.27,00:00.36,دَنْديط...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+2,2.66,6.46,00:02.66,قرية من قرى مركز مِيت غَمْر، بمحافظة الدقهلية.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+3,7.82,10.72,00:07.82,من حوالي ميتين سنة...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+4,12.0,15.68,00:12.00,نابليون بونابرت بنفسه، أصدر أوامر عشان البلد دي.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+5,17.64,20.9,00:17.64,وفيها لقوا حجر، عليه اسم فرعون مصري.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+6,22.96,24.32,00:22.96,ومنها خرج صوت...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+7,25.68,28.36,00:25.68,سمعه المصريين فجر يوم العبور.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+8,30.18,32.1,00:30.18,وفي يوم من الأيام...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+9,33.58,36.08,00:33.58,حصل حادث أليم في البلد.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+10,37.66,40.36,00:37.66,اتحول بعدها، لباب خير لأهلها.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+11,42.5,43.42,00:42.50,طيب...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+12,44.0,45.38,00:44.00,إيه اللي حصل في دنديط؟,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+13,47.16,48.36,00:47.16,ومن هنا...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+14,49.52,51.22,00:49.52,تبدأ حكايتنا.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+15,51.6,53.72,00:51.60,من مئات السنين...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+16,55.14,57.34,00:55.14,اتعرفت القرية باسم دَمْديط.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+17,57.76,61.72,00:57.76,ومع مرور السنين، اتغير حرف في الاسم.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+18,61.72,63.26,01:01.72,وبدل الميم، بقت نون.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+19,64.52,65.98,01:04.52,وبقى اسمها دَنْديط.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+20,67.6,74.1,01:07.60,وفيه رواية بين بعض أهل البلد، بتقول إن الاسم جه من أيام الحملة الفرنسية على مصر.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+21,74.1,77.32,01:14.10,لما الجنود الفرنسيين طلبوا من الفلاحين شوية بلح.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+22,77.32,80.96,01:17.32,وطريقة نطقهم للطلب، شبه اسم دنديط.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+23,82.96,84.46,01:22.96,بس الغريب...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+24,84.46,89.54,01:24.46,إن اسم دَمْديط، اتسجل قبل ما الفرنسيين ييجوا مصر بمئات السنين.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+25,91.16,94.84,01:31.16,ورغم اختلاف الروايات عن أصل الاسم...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+26,95.34,99.88,01:35.34,إلا إن اللي حصل بين أهل دنديط والفرنسيين، له حكاية تانية خالص.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+27,100.14,102.16,01:40.14,في سنة ١٧٩٨...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+28,104.46,108.82,01:44.46,وصلت الحملة الفرنسية لمصر، بقيادة نابليون بونابرت.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+29,110.24,114.96,01:50.24,وبدأت المواجهات بين الأهالي والفرنسيين، في بلاد عديدة من الدلتا.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+30,115.44,118.2,01:55.44,ومن ضمن البلاد دي...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+31,118.2,118.58,01:58.20,دَنْديط.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+32,120.62,122.9,02:00.62,وفي شهر سبتمبر من نفس السنة...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+33,124.5,130.36,02:04.50,أصدر نابليون أوامر لاتنين من قادة جيشه، بالتوجه لدنديط، والسيطرة عليها.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+34,131.96,135.48,02:11.96,وبيحكوا إن الأهالي، عشان يمنعوا تقدم الجنود...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+35,136.72,138.44,02:16.72,فتحوا جسور الترع.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+36,138.44,140.68,02:18.44,والميّه غرّقت الأراضي الزراعية.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+37,140.68,143.06,02:20.68,وصعّبت على الجنود الوصول للبلد.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+38,145.38,149.7,02:25.38,وحسب الرواية، المواجهات امتدت لقرية مِيت الفرماوي.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+39,150.56,153.0,02:30.56,والأهالي استخدموا مدفعين في مواجهة الفرنسيين.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+40,153.62,157.9,02:33.62,ومن وسط الأحداث دي، ظهر اسم الشيخ شاهين.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+41,158.66,162.68,02:38.66,اللي بيحكوا إنه قاد المقاومة، واستشهد في نفس السنة.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+42,163.2,166.18,02:43.20,وتفاصيل دوره، لسه محتاجة دليل يأكدها.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+43,167.18,169.44,02:47.18,بس فيه جزء من تاريخ دنديط...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+44,170.18,172.06,02:50.18,بيرجع لآلاف السنين.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+45,172.06,174.74,02:52.06,في شهر يناير، سنة ٢٠٢٠...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+46,177.04,179.1,02:57.04,وهم بيعملوا الصرف الصحي في البلد...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+47,180.98,183.12,03:00.98,لقوا تلات قطع حجرية قديمة.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+48,184.18,185.62,03:04.18,اتنين منهم، عليهم نقوش فرعونية.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+49,185.62,188.82,03:05.62,ولقوا معاهم أجزاء من أواني فخار قديمة.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+50,189.74,192.14,03:09.74,وبعد ما لجنة من الآثار فحصت الأحجار...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+51,193.18,195.2,03:13.18,اتأكدوا إنها قطع أثرية بالفعل.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+52,196.18,197.58,03:16.18,بس الغريب...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+53,198.18,201.82,03:18.18,إن دي مش أول مرة يظهر فيها أثر فرعوني في دنديط.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+54,202.78,205.98,03:22.78,المؤرخ سليم حسن، ذكر في موسوعة مصر القديمة...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+55,205.98,210.18,03:25.98,إنهم لقوا في دنديط حجر، عليه اسم الملك نِقْطانِب التاني.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+56,210.9,212.32,03:30.90,من حوالي ألفين وتلتمية سنة.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+57,214.3,218.62,03:34.30,وفيه احتمال إن الحجر ده، اتنقل زمان من تل بسطة، بمحافظة الشرقية.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+58,219.7,224.42,03:39.70,وفي دنديط برضه، فيه قبة قديمة، منسوبة لمحمد بن تميم الداري.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+59,224.42,228.52,03:44.42,عمرها قرب على تلتمية سنة.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+60,228.52,230.66,03:48.52,ولو رجعنا لشوارع دنديط زمان...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+61,231.32,234.62,03:51.32,هنلاقي حياة بسيطة، ليها طعم تاني خالص.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+62,235.38,236.74,03:55.38,الجناين والنخيل...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+63,237.84,239.62,03:57.84,وترعة الدنديطية...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+64,240.42,242.88,04:00.42,وعربيات الكارو، والسوق الشعبي.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+65,243.42,246.66,04:03.42,وريحة العيش، وهو طالع من الفرن الطيني.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+66,247.42,252.12,04:07.42,ومين من أهل دنديط، لسه فاكر أيام المدرسة الإعدادية بنين، في شارع الشهيد؟,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+67,253.12,256.12,04:13.12,ولمّة الصحاب، وهما راجعين من المدرسة؟,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+68,256.12,259.8,04:16.12,وعلى أطراف الطرق، وجنب الترع...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+69,261.04,262.56,04:21.04,انتشرت ورش الجريد.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+70,263.88,266.64,04:23.88,والغريب، إن الورش نفسها اتعملت من الجريد.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+71,267.68,272.2,04:27.68,ومنها خرجت أقفاص، ومقاعد، وأثاث للبيوت.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+72,272.2,277.74,04:32.20,وفيه بيوت عاشت من صناعة الحصير، وسلال البوص.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+73,278.78,280.56,04:38.78,ومن ضمن الحكايات الجميلة...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+74,281.4,284.64,04:41.40,فيه راجل من الفيوم، اتعلم الصنعة من أبوه.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+75,286.4,287.92,04:46.40,وجِه دنديط، عشان النخيل.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+76,288.56,295.3,04:48.56,ومع الأيام، حب أهلها، واتجوز منها، واستقر فيها.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+77,296.56,297.72,04:56.56,النخيل جابه لدنديط...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+78,299.68,303.72,04:59.68,وطيبة أهلها، خلّته يفضل فيها.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+79,305.3,307.8,05:05.30,ومن بين بيوت البلد دي...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+80,308.96,313.18,05:08.96,بدأت رحلة طفل صغير، صوته وصل لملايين المصريين.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+81,313.48,314.8,05:13.48,سنة ١٩٣٤...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+82,317.34,320.26,05:17.34,اتولد في دنديط، الشيخ محمد أحمد شبيب.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+83,320.8,324.14,05:20.80,وهو عنده سنتين، تعب أوي.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+84,325.16,329.0,05:25.16,وأبوه نذر، لو ربنا شفاه، يحفّظه القرآن.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+85,329.0,331.78,05:29.00,وربنا شفاه.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+86,331.78,335.88,05:31.78,ومن قبل ما يحفظ أول جزء من القرآن، أبوه سماه الشيخ محمد.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+87,336.65,339.78,05:36.65,ولما يرجع البيت، أبوه يسمع منه اللي حفظه.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+88,340.73,342.82,05:40.73,ولما تم تسع سنين...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+89,342.82,347.6,05:42.82,أهل البلد ينادوا عليه، عشان يسمعوه وهو بيقرا القرآن.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+90,349.2,351.24,05:49.20,وعدّت السنين...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+91,351.24,353.35,05:51.24,والصوت اللي أهل دنديط حبوه...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+92,353.92,357.86,05:53.92,بقى يدخل بيوت المصريين من الراديو.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+93,357.86,360.88,05:57.86,وفجر يوم ستة أكتوبر، سنة ١٩٧٣...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+94,362.38,366.84,06:02.38,الشيخ محمد أحمد شبيب، هو اللي قرأ قرآن الفجر.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+95,367.98,371.98,06:07.98,وبعدها بساعات، عبر جنودنا قناة السويس.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+96,372.9,375.78,06:12.90,ومن يومها، اتعرف باسم قارئ النصر.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+97,376.76,380.94,06:16.76,ومن دنديط، خرج اسم تاني، وصل للعالمية.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+98,381.98,383.42,06:21.98,الكابتن جهاد جريشة.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+99,383.98,385.54,06:23.98,الحكم الدولي المصري.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+100,386.98,389.14,06:26.98,سنة ٢٠١٨، في كأس العالم بروسيا...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+101,389.14,393.52,06:29.14,اتقابل منتخب إنجلترا مع منتخب بنما.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+102,393.52,397.18,06:33.52,واللي أدار الماتش ده...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+103,397.88,401.14,06:37.88,ابن دنديط، جهاد جريشة.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+104,401.78,405.94,06:41.78,وفي نفس السنة، فاز برئاسة مركز شباب دنديط.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+105,406.88,408.28,06:46.88,بس فيه موقف تاني...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+106,409.82,414.04,06:49.82,بيورينا أهل دنديط بيقفوا جنب بعض إزاي، وقت الشدة.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+107,414.6,415.64,06:54.60,سنة ٢٠١٦...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+108,417.84,419.38,06:57.84,حصل حريق في مخبز في دنديط.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+109,421.3,423.32,07:01.30,واتصاب عدد من أهل البلد.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+110,423.32,427.6,07:03.32,وبدأت النداءات، عشان الناس تتبرع بالدم للمصابين.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+111,428.82,431.92,07:08.82,ومن هنا، جات فكرة لشباب البلد.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+112,431.92,436.12,07:11.92,ليه نستنى لحد ما تحصل مصيبة، عشان ندور على متبرعين؟,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+113,436.96,439.66,07:16.96,وبدأوا ينظموا حملات للتبرع بالدم.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+114,440.88,443.14,07:20.88,وفي شهر مارس، سنة ٢٠١٩...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+115,444.15,445.76,07:24.15,وفي حملة واحدة بس...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+116,446.32,448.28,07:26.32,جمعوا ستمية كيس دم.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+117,449.36,453.08,07:29.36,عشان يساعدوا أي حد من أهل البلد، وقت ما يحتاج.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+118,454.84,456.36,07:34.84,حادث وجع قلوب ناس...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+119,457.88,460.18,07:37.88,خرج من وراه باب خير لناس تانية.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+120,461.48,462.94,07:41.48,ودي دَنْديط...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+121,463.94,467.1,07:43.94,قرية واجهت جيش نابليون.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+122,467.78,470.72,07:47.78,وخرج منها صوت، ارتبط بيوم النصر.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+123,470.72,474.42,07:50.72,وابن من أبنائها، وصل لملاعب العالم.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+124,474.94,477.26,07:54.94,وفيها ناس، مسمعناش عنهم...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+125,477.94,480.4,07:57.94,بس سابوا أثر جميل في حياة غيرهم.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+126,480.4,483.04,08:00.40,ومهما حكينا عن دنديط...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+127,483.04,487.26,08:03.04,هيفضل فيه حكايات، ميعرفهاش غير أهلها.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+128,488.4,489.9,08:08.40,ولو إنت من دنديط...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+129,490.4,494.8,08:10.40,إيه أجمل ذكرى من أيام زمان، نفسك تعيشها من جديد؟,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+130,495.4,498.36,08:15.40,وكل الحب والتقدير، لأهل دنديط الطيبين.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+131,499.5,500.98,08:19.50,حكايات منسية...,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
+132,500.98,503.6,08:20.98,لكل سر حكاية.,ASR word alignment (faster-whisper small) to approved script; verify at rough cut
