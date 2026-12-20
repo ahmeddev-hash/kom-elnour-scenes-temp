@@ -1,0 +1,95 @@
+shot,start,end,frames,kind,asset,crop,offset,speed,note
+S01,0,188,188,v,S01,1,0.033333333333333395,1.0,original generated video
+S02,188,305,117,v,S02A,1,0.025,1.0,original generated A
+S02,305,423,118,v,S02B,1,0.016666666666666607,1.0,original generated B
+S03,423,551,128,v,S03,1,0,0.9337500000000001,original generated video
+S04,551,724,173,v,S04,1,0,0.9683236994219654,original generated video
+S05,724,904,180,v,S05,1,0,0.9306666666666668,original generated video
+S06,904,1020,116,v,S06,1,0.033333333333333395,1.0,original generated video
+S07,1020,1132,112,v,S07,1,0.06666666666666661,1.0,original generated video
+S08,1132,1238,106,v,S08,1,0,0.9907363018867924,original generated video
+S09,1238,1386,148,v,S09,1,0.008333266666666539,1.0,original generated video
+S10,1386,1504,118,v,S10A,1,6.66666666759852e-08,0.9959322576271187,original generated A
+S10,1504,1622,118,v,S10B,1,6.66666666759852e-08,0.9959322576271187,original generated B
+S11,1622,1778,156,v,S11,1,0,0.996923076923077,original generated video
+S12,1778,1884,106,v,S12A,1,6.66666666759852e-08,0.9954717584905661,original generated A
+S12,1884,1991,107,v,S12B,1,0,0.9861682990654208,original generated B
+S13,1991,2089,98,v,S13A,1,0.008333333333333392,1.0,original generated A
+S13,2089,2188,99,v,S13B,1,0,0.9850504242424243,original generated B
+S14,2188,2295,107,v,S14A,1,0.008333333333333392,1.0,original generated A
+S14,2295,2403,108,v,S14B,1,0,0.9955555555555556,original generated B
+S15,2403,2524,121,v,S15A,1,0,0.9877685950413223,original generated A
+S15,2524,2646,122,v,S15B,1,0,0.9796721311475411,original generated B
+S16,2646,2770,124,v,S16A,1,0,0.9638709677419355,original generated A
+S16,2770,2895,125,v,S16B,1,0,0.9881600640000002,original generated B
+S17,2895,3031,136,v,S17A,1,0.06666666666666661,1.0,original generated A
+S17,3031,3167,136,v,S17B,1,6.66666666759852e-08,0.9964706352941177,original generated B
+S18,3167,3323,156,v,S18,1,0,0.9905127692307693,original generated video
+S19,3323,3376,53,v,S19,1,0,0.9909432452830188,original generated video
+S20,3376,3489,113,v,S20,1,0.2,1.0,original generated video
+S21,3489,3687,198,v,S21A,1,0,0.9672727272727273,"one generated shot, reuse cropped detail if needed"
+S22,3687,3917,230,i,S22,1,0.0,1.0,approved still; no exact motion
+S23,3917,4012,95,i,S23,1,0.0,1.0,approved still; no exact motion
+S24,4012,4129,117,i,S24,1,0.0,1.0,approved still; no exact motion
+S25,4129,4344,215,v,S25A,1,0,0.8907906976744185,"one generated shot, reuse cropped detail if needed"
+S26,4344,4554,210,i,S26,1,0.0,1.0,approved still; no exact motion
+S27,4554,4708,154,i,S27,1,0.0,1.0,approved still; no exact motion
+S28,4708,4867,159,i,S28,1,0.0,1.0,approved still; no exact motion
+S29,4867,4944,77,i,S29,1,0.0,1.0,approved still; no exact motion
+S30,4944,5071,127,v,S03,1.14,0,0.9411023622047244,motivated matching montage reuse
+S30,5071,5143,72,i,S30,1.0,0.0,1.0,approved still; no exact motion
+S31,5143,5273,130,i,S31,1,0.0,1.0,approved still; no exact motion
+S32,5273,5484,211,i,S32,1,0.0,1.0,approved still; no exact motion
+S33,5484,5649,165,i,S33,1,0.0,1.0,approved still; no exact motion
+S34,5649,5770,121,v,S34,1,0,0.9877685950413223,original generated video
+S35,5770,5842,72,v,S35,1,0.2,1.0,original generated video
+S36,5842,5938,96,v,S36,1,0.2,1.0,original generated video
+S37,5938,6075,137,i,S37,1,0.0,1.0,approved still; no exact motion
+S38,6075,6147,72,i,S38,1,0.0,1.0,approved still; no exact motion
+S39,6147,6266,119,i,S39,1,0.0,1.0,approved still; no exact motion
+S39,6266,6424,158,v,S40,1.13,0.2,1.0,motivated matching montage reuse
+S40,6424,6533,109,v,S40,1,0.2,1.0,original generated video
+S41,6533,6691,158,i,S41,1,0.0,1.0,approved still; no exact motion
+S42,6691,6874,183,v,S42,1,0.07500000000000001,1.0,original generated video
+S43,6874,7117,243,v,S43A,1,0,0.7881481481481482,"one generated shot, reuse cropped detail if needed"
+S44,7117,7327,210,i,S44,1,0.0,1.0,approved still; no exact motion
+S45,7327,7524,197,v,S45A,1,0,0.9721827411167513,"one generated shot, reuse cropped detail if needed"
+S46,7524,7699,175,i,S46,1,0.0,1.0,approved still; no exact motion
+S47,7699,7896,197,i,S47,1,0.0,1.0,approved still; no exact motion
+S48,7896,8114,218,v,S48A,1,0,0.8785321100917431,"one generated shot, reuse cropped detail if needed"
+S48,8114,8178,64,v,S48A,1.1400000000000001,5.533333333333333,0.9175000000000001,"one generated shot, reuse cropped detail if needed; second detail"
+S49,8178,8381,203,i,S49,1,0.0,1.0,approved still; no exact motion
+S50,8381,8443,62,i,S50,1,0.0,1.0,approved still; no exact motion
+S50,8443,8589,146,v,S04,1.18,0.1833333333333334,1.0,motivated matching montage reuse
+S51,8589,8832,243,v,S51A,1,0,0.7881481481481482,"one generated shot, reuse cropped detail if needed"
+S52,8832,8950,118,i,S52,1,0.0,1.0,approved still; no exact motion
+S53,8950,9042,92,v,S34,1.06,0.2,1.0,motivated matching montage reuse
+S54,9042,9252,210,v,S54A,1,0,0.912,"one generated shot, reuse cropped detail if needed"
+S54,9252,9288,36,v,S54A,1.1400000000000001,6.56,0.9466666666666669,"one generated shot, reuse cropped detail if needed; second detail"
+S55,9288,9444,156,i,S55,1,0.0,1.0,approved still; no exact motion
+S56,9444,9643,199,i,S56,1,0.0,1.0,approved still; no exact motion
+S57,9643,9765,122,i,S57,1,0.0,1.0,approved still; no exact motion
+S58,9765,9950,185,v,S58,1,0.0583333333333334,1.0,original generated video
+S59,9950,10160,210,v,S59A,1,0,0.912,"one generated shot, reuse cropped detail if needed"
+S60,10160,10234,74,i,S60,1,0.0,1.0,approved still; no exact motion
+S60,10234,10292,58,v,S58,1.15,0.2,1.0,motivated matching montage reuse
+S61,10292,10487,195,i,S61,1,0.0,1.0,approved still; no exact motion
+S62,10487,10581,94,v,S62,1,0.2,1.0,original generated video
+S63,10581,10707,126,i,S63,1,0.0,1.0,approved still; no exact motion
+S63,10707,10785,78,v,S62,1.1,0.2,1.0,motivated matching montage reuse
+S64,10785,10916,131,i,S64,1,0.0,1.0,approved still; no exact motion
+S65,10916,11026,110,v,S06,1.09,0.0833333333333334,1.0,motivated matching montage reuse
+S65,11026,11076,50,i,S65,1,0.0,1.0,approved still; no exact motion
+S66,11076,11150,74,v,S16B,1.06,0.2,1.0,motivated matching montage reuse
+S66,11150,11227,77,v,S01,1.14,0.2,1.0,motivated matching montage reuse
+S67,11227,11297,70,v,S04,1.24,0.2,1.0,motivated matching montage reuse
+S68,11297,11338,41,v,S54A,1.12,0.2,1.0,motivated matching montage reuse
+S68,11338,11399,61,v,S70,1.17,0.2,1.0,motivated matching montage reuse
+S69,11399,11444,45,v,S40,1.15,0.2,1.0,motivated matching montage reuse
+S69,11444,11487,43,v,S36,1.14,0.2,1.0,motivated matching montage reuse
+S69,11487,11530,43,v,S62,1.16,0.2,1.0,motivated matching montage reuse
+S70,11530,11722,192,v,S70,1,0,0.9975,original generated video
+S71,11722,11843,121,v,S34,1.17,0,0.9877685950413223,motivated matching montage reuse
+S71,11843,11890,47,i,S71,1,0.0,1.0,approved still; no exact motion
+S72,11890,11988,98,i,S72,1,0.0,1.0,approved still; no exact motion
+S73,11988,12095,107,i,S73,1,0.0,1.0,approved still; no exact motion
