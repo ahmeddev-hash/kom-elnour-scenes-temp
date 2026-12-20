@@ -1,0 +1,2 @@
+cue_id,file_name,audio_resource_id,category_folder,scene_id,start_timecode,end_timecode,source_in,source_out,level_db,fade_in_sec,fade_out_sec,pan,duck_under_narrator_db,purpose_ar
+EXAMPLE_001,Drone.mp4,3607214826121829,01_Cinematic,S01,00:00.000,00:08.000,00:00.000,00:08.000,-18,1.5,2.0,center,-6,مثال فقط: درون منخفض تحت الهوك
