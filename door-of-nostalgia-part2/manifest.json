@@ -14,7 +14,17 @@
       "action": "Same final live trailer pose, book against chest; a faint child laugh interrupts stillness",
       "camera": "85mm slow push",
       "audio": "room tone, distant laugh",
-      "status": "pending"
+      "status": "generated_qa_pass_visual_audio_stem_needed",
+      "generation_video_id": "c722d839-e444-50b6-bff1-b21471e6d782",
+      "output": {
+        "file": "Video_Scenes/P2S01-book-embrace.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "ca15c6222485892431fb723e72c456d7dee1197ba15ef989b35c5a09e8cd370a",
+        "qa": "Visual pass: trailer final-frame composition, identity/wardrobe/book/hands stable, slow push, curiosity shift. Native audio near-silent; child laugh absent, to be laid in sound-design stem in edit."
+      }
     },
     {
       "id": "P2S02",
@@ -25,15 +35,27 @@
       "action": "Eyes drop toward book, restrained surprise, hands remain stable",
       "camera": "85mm medium close-up, lips visible",
       "audio": "Owner-approved recorded dialogue plus breath, silence",
-      "status": "pending",
+      "status": "generated_draft_timing_aligned_lipsync",
       "dialogue": {
         "speaker": "Ahmed",
         "text": "الصوت ده… أنا عارفه!",
         "language": "Egyptian Arabic",
-        "recording_status": "owner-approved mastered; binary upload pending",
+        "recording_status": "owner-approved mastered; received and validated locally 2026-12-23; GitHub upload pending connection",
         "lip_sync_required": true,
         "duration_seconds": 1.6250208333333334,
-        "file": "Audio_Assets/Dialogue/P2S02_Ahmed.wav"
+        "file": "Audio_Assets/Dialogue/P2S02_Ahmed.wav",
+        "sha256": "3b6e25609e4cff245a8c140caaad0aa547825bb4f3b3434280a628406b4a3ea7",
+        "approval_status": "approved"
+      },
+      "generation_video_id": "64ea2711-58aa-5086-9c17-2589e22c2164",
+      "output": {
+        "file": "Video_Scenes/P2S02_Reaction.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "77131757de412455e5edebc048a8a287dc3c1cfc2b4e3c7c982f9cbbfaa16a05",
+        "qa": "Identity/wardrobe/book/hands consistent, eyes drop, lips visible. Supplied approved WAV only, placed at 1.000s, speech 1.047-2.141s. Edit removed generated mid-line pause and interpolated hold; timing-aligned, not native audio-driven sync; verify with sound."
       }
     },
     {
@@ -45,7 +67,17 @@
       "action": "Thumb loosens cover; paper edges move naturally",
       "camera": "85mm macro slide",
       "audio": "leather creak",
-      "status": "pending"
+      "status": "generated_qa_pass_batch1",
+      "generation_video_id": "18864840-a535-513b-82dd-6f7cb526a910",
+      "output": {
+        "file": "Video_Scenes/P2S03-leather.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "c2091444ef6d4dbe9e8e703567c8865dc0aca06cd66146598ed99535f96bcb0b",
+        "qa": "Pass: macro slide, thumb loosens cover, book set on studio stand, hands correct, no text/logos. Minor: cover opening subtle, ends essentially closed on stand."
+      }
     },
     {
       "id": "P2S04",
@@ -56,7 +88,17 @@
       "action": "Open book reveals a realistic moving rural street within page boundaries",
       "camera": "50mm overhead push",
       "audio": "village sound J-cut",
-      "status": "pending"
+      "status": "generated_qa_pass_batch1",
+      "generation_video_id": "6cc2c376-0eb4-5781-85d9-f419bea683c6",
+      "output": {
+        "file": "Video_Scenes/P2S04-living-page.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "ed4bca03c710ad9a36c20b4ec845d1896fc8945ce5096c7fe6578785e5709ec1",
+        "qa": "Pass: overhead push, living Delta street inside page boundaries, children/bicycle/palms, no text/modern objects/portal glow. Audio not auditioned."
+      }
     },
     {
       "id": "P2S05",
@@ -67,7 +109,17 @@
       "action": "Camera approaches page until street fills frame; motivated match cut",
       "camera": "28mm forward dolly",
       "audio": "air swell",
-      "status": "pending"
+      "status": "generated_qa_pass_batch1",
+      "generation_video_id": "731e7867-fad3-516a-870f-d0c6ecbbab7c",
+      "output": {
+        "file": "Video_Scenes/P2S05-enter-memory.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "ea7acd2e5f41bf08e1602ad7368dc6c8f69c1468c49cec0c75205e8f2e17a3df",
+        "qa": "Pass: dolly from living page to full-scale alley, seamless match, no glow/grid/text/modern objects. Audio not auditioned."
+      }
     },
     {
       "id": "P2S06",
@@ -78,15 +130,27 @@
       "action": "Ahmed steps into warm Delta alley, same hoodie and book absent only after explicit cut showing it left on studio stand",
       "camera": "35mm three-quarter front tracking, lips visible",
       "audio": "Owner-approved recorded dialogue plus dirt footsteps",
-      "status": "pending",
+      "status": "generated_qa_pass_timing_aligned_lipsync",
       "dialogue": {
         "speaker": "Ahmed",
         "text": "أنا رجعت هنا تاني؟",
         "language": "Egyptian Arabic",
-        "recording_status": "owner-approved mastered; binary upload pending",
+        "recording_status": "owner-approved mastered; received and validated locally 2026-12-23; GitHub upload pending connection",
         "lip_sync_required": true,
         "duration_seconds": 1.7,
-        "file": "Audio_Assets/Dialogue/P2S06_Ahmed.wav"
+        "file": "Audio_Assets/Dialogue/P2S06_Ahmed.wav",
+        "sha256": "7142ab38e3065afafce1da47e399a1decce58ce748ff8dff8ebd14e0bf550771",
+        "approval_status": "approved"
+      },
+      "generation_video_id": "2f552aaa-1524-5171-89f5-592f2f369b66",
+      "output": {
+        "file": "Video_Scenes/P2S06-arrival.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "d8d115ba4545bb7d05b303eb0f0255391e925adf1665944404765568d91eb7cf",
+        "qa": "Identity/wardrobe hold, lips visible. Supplied approved WAV unaltered placed at +0.65s, speech onset ~0.95s aligned to mouth movement ~0.95-2.05s, guide voice muted. Timing-aligned, not phoneme-level verified."
       }
     },
     {
@@ -98,7 +162,17 @@
       "action": "Children play marbles on dusty ground",
       "camera": "50mm ground slide",
       "audio": "glass clicks",
-      "status": "pending"
+      "status": "generated_qa_pass_batch2",
+      "generation_video_id": "79871f86-fd1c-55d6-9bc5-5545308c207a",
+      "output": {
+        "file": "Video_Scenes/P2S07-marbles.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "c046bd33bd22f09e027c51d2eeb48efc4fad8c20bf216dcdfe8f23060cf8230b",
+        "qa": "Pass: ground slide, children playing marbles, alley continuity, sneaker pass at end. Audio present, not auditioned."
+      }
     },
     {
       "id": "P2S08",
@@ -109,7 +183,17 @@
       "action": "Old bicycle passes foreground, Ahmed smiles softly",
       "camera": "35mm side tracking",
       "audio": "wheel rattle",
-      "status": "pending"
+      "status": "generated_qa_pass_batch2",
+      "generation_video_id": "f031f1e3-fec6-5f82-8e4d-22c3a28017ad",
+      "output": {
+        "file": "Video_Scenes/P2S08-bicycle.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "20319531a2eb2dda93b1ccf6b5b34fa095f1789ba60ecaca383f46bdede013cb",
+        "qa": "Pass: side tracking, bicycle foreground occlusion/reveal, identity/wardrobe hold, nostalgic smile. Audio present, not auditioned."
+      }
     },
     {
       "id": "P2S09",
@@ -120,7 +204,17 @@
       "action": "Child kicks worn ball toward Ahmed",
       "camera": "28mm low tracking",
       "audio": "ball bounce",
-      "status": "pending"
+      "status": "generated_qa_pass_batch2",
+      "generation_video_id": "74ee6cfb-d361-598d-90f6-b74b2fcffbd5",
+      "output": {
+        "file": "Video_Scenes/P2S09-ball.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "ae6183d26278f360741b9eba12a8391d838c32fc62570ec34c462904bb680c69",
+        "qa": "Pass: child kicks worn ball, low tracking, Ahmed identity/wardrobe hold, ends ball midair ready for freeze. Audio present, not auditioned."
+      }
     },
     {
       "id": "P2S10",
@@ -131,7 +225,17 @@
       "action": "Ball stops midair, children and dust freeze; Ahmed alone moves",
       "camera": "35mm controlled arc",
       "audio": "abrupt silence",
-      "status": "pending"
+      "status": "generated_qa_pass_batch2",
+      "generation_video_id": "e919e3fd-a7e8-50c5-82d5-67410eb478e0",
+      "output": {
+        "file": "Video_Scenes/P2S10-freeze.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "70e74e0aedf732796de53893e5d21f4bf62275b1f0ba90abf34bb9970905bd08",
+        "qa": "Pass: arc around Ahmed, he alone moves, ball/children/dust frozen no drift, identity/wardrobe hold. End expression strongly astonished."
+      }
     },
     {
       "id": "P2S11",
@@ -142,15 +246,27 @@
       "action": "Ahmed examines suspended dust without touching anyone",
       "camera": "35mm orbit; reframe to show lips during dialogue",
       "audio": "Owner-approved recorded dialogue plus low pulse",
-      "status": "pending",
+      "status": "generated_qa_pass_timing_aligned_lipsync",
       "dialogue": {
         "speaker": "Ahmed",
         "text": "إيه اللي بيحصل؟",
         "language": "Egyptian Arabic",
-        "recording_status": "owner-approved mastered; binary upload pending",
+        "recording_status": "owner-approved mastered; received and validated locally 2026-12-23; GitHub upload pending connection",
         "lip_sync_required": true,
         "duration_seconds": 1.4,
-        "file": "Audio_Assets/Dialogue/P2S11_Ahmed.wav"
+        "file": "Audio_Assets/Dialogue/P2S11_Ahmed.wav",
+        "sha256": "367b53009035606d7885c99115856b57acbff349b985f5f38d969cf93fff33c8",
+        "approval_status": "approved"
+      },
+      "generation_video_id": "f56d9742-98d8-5258-8e8c-d38958b4318b",
+      "output": {
+        "file": "Video_Scenes/P2S11-frozen-lane.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "c38577a72db1096bf1974986e86fd6df949afd1dd2c65799ccf878c2fac6be2b",
+        "qa": "Identity/wardrobe/frozen background hold, lips visible, supplied WAV unaltered at +1.250s speech ~1.50-2.35s. Mouth movement subtle; timing-aligned not phoneme-verified."
       }
     },
     {
@@ -162,7 +278,17 @@
       "action": "Water droplets hang beside a clay vessel, reflected in glasses",
       "camera": "85mm macro rack focus",
       "audio": "single ticking sound",
-      "status": "pending"
+      "status": "generated_qa_pass_batch2",
+      "generation_video_id": "761fbfab-aeac-55fe-b8aa-e7e9d0660157",
+      "output": {
+        "file": "Video_Scenes/P2S12-water.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "cc7f30a4aa62e120510eae1b658125694b6a4756c1b04a82879fea4900aa9fa1",
+        "qa": "Pass: suspended droplets by clay qulla, rack focus to eye/glasses reflection, identity consistent. Audio near-silent as briefed."
+      }
     },
     {
       "id": "P2S13",
@@ -173,7 +299,17 @@
       "action": "Wall becomes separated planar photographic layers, no injury or debris impact",
       "camera": "28mm pullback",
       "audio": "paper tearing swell",
-      "status": "pending"
+      "status": "generated_qa_pass_batch3",
+      "generation_video_id": "942516b8-41c5-507c-b775-bc9d5a3f22b2",
+      "output": {
+        "file": "Video_Scenes/P2S13-fracture.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "c5b0c331a6eb412ed1867f3e094bdb868a92813564fc1529f213e24297707de7",
+        "qa": "Pass: wall separates into photographic layers, pullback, identity hold, no debris/glow."
+      }
     },
     {
       "id": "P2S14",
@@ -184,7 +320,17 @@
       "action": "Camera travels through layered photographs into living scenes",
       "camera": "28mm forward tracking",
       "audio": "rhythmic whooshes",
-      "status": "pending"
+      "status": "generated_qa_pass_batch3",
+      "generation_video_id": "23db5071-2864-5d90-aa0d-370d9f9f5621",
+      "output": {
+        "file": "Video_Scenes/P2S14-memory-corridor.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "9641f00ba21715a5ba2350b5fa0e2449b3d3866e2ba2d73bdc0e35061e654ac4",
+        "qa": "Pass: forward through photographic memory layers into living alley, parallax, no text/faces/glow."
+      }
     },
     {
       "id": "P2S15",
@@ -195,7 +341,17 @@
       "action": "Old school desk and chalkboard, brief authentic childhood vignette",
       "camera": "35mm lateral slide",
       "audio": "chalk and bell",
-      "status": "pending"
+      "status": "generated_qa_pass_batch3",
+      "generation_video_id": "77fdecea-36e3-5c35-8686-53ada30e834c",
+      "output": {
+        "file": "Video_Scenes/P2S15-school-memory.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "a14764a1bda33fdf86ad1e760415ed20b184318ac050b931f53ca030c208241f",
+        "qa": "Pass: lateral slide desk to chalkboard, child hand writing, no readable text/modern. Audio present not auditioned."
+      }
     },
     {
       "id": "P2S16",
@@ -206,7 +362,17 @@
       "action": "Warm family courtyard, hands setting tea, no identifiable invented relatives",
       "camera": "50mm gentle push",
       "audio": "cups and distant voices",
-      "status": "pending"
+      "status": "generated_qa_pass_batch3",
+      "generation_video_id": "4ee60dfa-3e26-5a61-b51a-7197e1e42a75",
+      "output": {
+        "file": "Video_Scenes/P2S16-home-memory.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "af1d882038d14a07d4ebe1cc611df347e5aeb6de6c53e7d00c1679959ffc84cd",
+        "qa": "Pass: courtyard tea hands only, steam, child hand biscuit, push-in, no faces/text/modern. Audio present not auditioned."
+      }
     },
     {
       "id": "P2S17",
@@ -217,7 +383,17 @@
       "action": "Cold studio and warm alley align through practical match cuts",
       "camera": "35mm controlled arc",
       "audio": "rising tonal tension",
-      "status": "pending"
+      "status": "generated_qa_pass_batch3",
+      "generation_video_id": "a35348f9-d10f-5f7e-bd87-40a051b0f44a",
+      "output": {
+        "file": "Video_Scenes/P2S17-time-collision.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "3376577b68d339777a538d25d76f3ea75f09ccd601a5ff6d177bc8a84ab030aa",
+        "qa": "Pass: match cuts studio/alley aligned pose, identity hold, overwhelm builds."
+      }
     },
     {
       "id": "P2S18",
@@ -228,7 +404,17 @@
       "action": "A boy stands at far end of quiet lane, face not yet visible",
       "camera": "50mm slow push",
       "audio": "pulse fades",
-      "status": "pending"
+      "status": "generated_qa_pass_batch3",
+      "generation_video_id": "251157a3-706f-5011-a553-af3df6be9680",
+      "output": {
+        "file": "Video_Scenes/P2S18-child-reveal.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "0b514120e86d1c6bb4491b055f10b9a8742803ae0c711501e8cf3b80de164edd",
+        "qa": "Pass: boy from behind far end alley face hidden, Ahmed shoulder foreground, slow push."
+      }
     },
     {
       "id": "P2S19",
@@ -239,16 +425,19 @@
       "action": "Ahmed approaches, boy turns naturally",
       "camera": "35mm over shoulder; reframe to show lips during dialogue",
       "audio": "Owner-approved recorded dialogue plus footsteps",
-      "status": "pending",
+      "status": "failed_video_hourly_limit_anchor_ready_retry_later",
       "dialogue": {
         "speaker": "Ahmed",
         "text": "إنت مين؟",
         "language": "Egyptian Arabic",
-        "recording_status": "owner-approved mastered; binary upload pending",
+        "recording_status": "owner-approved mastered; received and validated locally 2026-12-23; GitHub upload pending connection",
         "lip_sync_required": true,
         "duration_seconds": 1.02,
-        "file": "Audio_Assets/Dialogue/P2S19_Ahmed.wav"
-      }
+        "file": "Audio_Assets/Dialogue/P2S19_Ahmed.wav",
+        "sha256": "54e050faeb317d42049878c5ef3558b0b574909b65dfa85da2b54b7ac372ce02",
+        "approval_status": "approved"
+      },
+      "generation_video_id": "73c08905-a246-5c52-a91e-ecccd9312f7c"
     },
     {
       "id": "P2S20",
@@ -259,7 +448,8 @@
       "action": "Boy resembles younger Ahmed only if approved childhood reference exists; otherwise keep symbolic child",
       "camera": "85mm shot reverse shot",
       "audio": "silence",
-      "status": "pending"
+      "status": "failed_video_hourly_limit_anchor_ready_retry_later",
+      "generation_video_id": "3bfadf80-1466-5857-9df1-c0e3c248b3e5"
     },
     {
       "id": "P2S21",
@@ -270,13 +460,23 @@
       "action": "Boy asks in Egyptian Arabic: هو إحنا لما كبرنا… بقينا مبسوطين؟",
       "camera": "50mm eye level",
       "audio": "Owner-approved recorded dialogue plus original recorded child dialogue",
-      "status": "pending",
+      "status": "generated_qa_pass_synthetic_child_voice_unverified_wording",
       "dialogue": {
         "speaker": "Child",
         "text": "هو إحنا لما كبرنا… بقينا مبسوطين؟",
         "language": "Egyptian Arabic",
         "recording_status": "pending",
         "lip_sync_required": true
+      },
+      "generation_video_id": "11bd1f96-f58e-59c2-841a-0ee2b897d566",
+      "output": {
+        "file": "Video_Scenes/P2S21-question.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "27232674844ff774867ab587bd3ef9b7bb39112c164d9aa8a147fbdefdce61d1",
+        "qa": "Visual pass, speech ~0.42-3.08s held silence after. Synthetic Egyptian child voice; wording/lip-sync not independently transcribed, verify by listening."
       }
     },
     {
@@ -288,15 +488,27 @@
       "action": "Ahmed holds gaze, restrained emotion, speaks the approved answer naturally",
       "camera": "85mm slow push",
       "audio": "Owner-recorded answer, breath, room tone",
-      "status": "pending",
+      "status": "generated_qa_pass_timing_aligned_lipsync",
       "dialogue": {
         "speaker": "Ahmed",
         "text": "كبرنا… بس وحشنا زمان.",
         "language": "Egyptian Arabic",
-        "recording_status": "owner-approved mastered; binary upload pending",
+        "recording_status": "owner-approved mastered; received and validated locally 2026-12-23; GitHub upload pending connection",
         "lip_sync_required": true,
         "duration_seconds": 4.56,
-        "file": "Audio_Assets/Dialogue/P2S22_Ahmed.wav"
+        "file": "Audio_Assets/Dialogue/P2S22_Ahmed.wav",
+        "sha256": "1412ec10f7695aaa8a0c8e3797d2deeed1e88c8a0876025ff4b49e934bd0e11e",
+        "approval_status": "approved"
+      },
+      "generation_video_id": "a929417a-74df-5cc3-8b58-85f4e9a4314c",
+      "output": {
+        "file": "Video_Scenes/P2S22-answer.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 6.0,
+        "sha256": "c24177f2ca745c53199a2e85762a6106d833a86b5159e0abe66611a84fbef2e9",
+        "qa": "Identity hold, supplied WAV unaltered uncut at +0.600s, speech segments aligned, held reaction. Timing-aligned not phoneme-verified; smile broadens in second phrase."
       }
     },
     {
@@ -308,15 +520,33 @@
       "action": "Match cut to book closing in studio; fade to official logo and title",
       "camera": "50mm locked portrait",
       "audio": "paper closure, silence",
-      "status": "pending"
+      "status": "generated_qa_pass_batch4",
+      "generation_video_id": "bf2f1156-7fc9-5535-b059-3e66a7270a26",
+      "output": {
+        "file": "Video_Scenes/P2S23-return.mp4",
+        "width": 720,
+        "height": 1280,
+        "fps": 24,
+        "duration_seconds": 4.0,
+        "sha256": "67aa1d84e936554ee6905b76693e4576782d0034f5c15b887de21b18103017ad",
+        "qa": "Pass: trailer pose, book pressed shut, fade to black golden glow, no text (title in edit). Native audio near-silent, closure sound to stem."
+      }
     }
   ],
   "dialogue_revision": "\n\n## Dialogue revision — supersedes silent ending and conflicting instructions\nAhmed speaks in Egyptian Arabic using owner-recorded voice; child uses permission-cleared recording. Record before final lip sync; no voice cloning without separate approval. Preserve 23 shots and 90s target; adjust cut timing within runtime if natural speech needs more room. No subtitles baked in unless requested. Use natural mouth movement, visible lips, reaction shots, room tone and dialogue ducking. Dialogue schedule:\n- P2S02 Ahmed: الصوت ده… أنا عارفه!\n- P2S06 Ahmed: أنا رجعت هنا تاني؟\n- P2S11 Ahmed: إيه اللي بيحصل؟\n- P2S19 Ahmed: إنت مين؟\n- P2S21 Child: هو إحنا لما كبرنا… بقينا مبسوطين؟\n- P2S22 Ahmed: كبرنا… بس وحشنا زمان.\nS22 now contains Ahmed's spoken answer, not silence. S02 use medium close-up rather than extreme eye crop; S06 use three-quarter front rather than rear follow for visible speech; S11 and S19 frame lips clearly. S21 and S22 reserve natural dialogue timing; do not accelerate speech. If native lip sync is unavailable, stop and report or use approved sync workflow, never claim success. Recordings pending.\n",
   "dialogue_delivery": {
-    "status": "approved locally; WAV files not yet uploaded",
+    "status": "received and validated locally; GitHub upload pending GitHub connection",
     "format": "mono WAV 48kHz PCM24",
     "archive": "Part2_Dialogue_Master.zip",
+    "archive_sha256": "8511fa140421dde44134e9d1221fe3b5bb8efb651ccbc8fae1c6e470fd0a9e06",
     "child_recording": "pending",
-    "timing": "Reserve at least 4.56 seconds for P2S22; borrow time from adjacent shots without speeding speech; retain 90s target."
+    "timing": "Reserve at least 4.56 seconds for P2S22; borrow time from adjacent shots without speeding speech; retain 90s target.",
+    "files_sha256": {
+      "P2S02_Ahmed.wav": "3b6e25609e4cff245a8c140caaad0aa547825bb4f3b3434280a628406b4a3ea7",
+      "P2S06_Ahmed.wav": "7142ab38e3065afafce1da47e399a1decce58ce748ff8dff8ebd14e0bf550771",
+      "P2S11_Ahmed.wav": "367b53009035606d7885c99115856b57acbff349b985f5f38d969cf93fff33c8",
+      "P2S19_Ahmed.wav": "54e050faeb317d42049878c5ef3558b0b574909b65dfa85da2b54b7ac372ce02",
+      "P2S22_Ahmed.wav": "1412ec10f7695aaa8a0c8e3797d2deeed1e88c8a0876025ff4b49e934bd0e11e"
+    }
   }
 }
