@@ -1,0 +1,2 @@
+# باب الحنين — الجزء الثاني | الزمن اللي سرقناه
+Owner: Ahmed Khaled / Forgotten Tales. Target 90 seconds, 23 native four-second clips, trim final clip to two seconds or redistribute two seconds in edit. Production specification only: no new stills or videos generated. Original references remain in ../door-of-nostalgia/assets; do not redistribute elsewhere. Read MANUS_START.md, manifest.json, PROMPTS.md, AUDIO_QA.md. Original trailer is the continuity authority; obtain its final clean frame before generation. Public branch handoff only, not publication of final film.
