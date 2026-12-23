@@ -5,7 +5,7 @@ Global: photorealistic Egyptian cinematic short, vertical 9:16, natural skin and
 Duration 4 seconds. Camera: 85mm slow push. Action: Same final live trailer pose, book against chest; a faint child laugh interrupts stillness. Audio target: room tone, distant laugh. Keep prior shot continuity unless intentional cut. End on readable stable composition for next cut. Status: pending.
 
 ## P2S02 — Reaction
-Duration 4 seconds. Camera: 85mm eye close-up. Action: Eyes drop toward book, restrained surprise, hands remain stable. Audio target: breath, silence. Keep prior shot continuity unless intentional cut. End on readable stable composition for next cut. Status: pending.
+Duration 4 seconds. Camera: 85mm medium close-up, lips visible. Action: Eyes drop toward book, restrained surprise, hands remain stable. Audio target: breath, silence. Keep prior shot continuity unless intentional cut. End on readable stable composition for next cut. Status: pending.
 
 ## P2S03 — Leather
 Duration 4 seconds. Camera: 85mm macro slide. Action: Thumb loosens cover; paper edges move naturally. Audio target: leather creak. Keep prior shot continuity unless intentional cut. End on readable stable composition for next cut. Status: pending.
@@ -65,7 +65,18 @@ Duration 4 seconds. Camera: 85mm shot reverse shot. Action: Boy resembles younge
 Duration 4 seconds. Camera: 50mm eye level. Action: Boy asks in Egyptian Arabic: هو إحنا لما كبرنا… بقينا مبسوطين؟. Audio target: original recorded child dialogue. Keep prior shot continuity unless intentional cut. End on readable stable composition for next cut. Status: pending.
 
 ## P2S22 — Answer withheld
-Duration 4 seconds. Camera: 85mm slow push. Action: Ahmed holds gaze, restrained emotion, no spoken reply. Audio target: breath. Keep prior shot continuity unless intentional cut. End on readable stable composition for next cut. Status: pending.
+Duration 4 seconds. Camera: 85mm slow push. Action: Ahmed holds gaze, restrained emotion, speaks the approved answer. Audio target: breath. Keep prior shot continuity unless intentional cut. End on readable stable composition for next cut. Status: pending.
 
 ## P2S23 — Return
 Duration 4 seconds. Camera: 50mm locked portrait. Action: Match cut to book closing in studio; fade to official logo and title. Audio target: paper closure, silence. Keep prior shot continuity unless intentional cut. End on readable stable composition for next cut. Status: pending.
+
+
+## Dialogue revision — supersedes silent ending and conflicting instructions
+Ahmed speaks in Egyptian Arabic using owner-recorded voice; child uses permission-cleared recording. Record before final lip sync; no voice cloning without separate approval. Preserve 23 shots and 90s target; adjust cut timing within runtime if natural speech needs more room. No subtitles baked in unless requested. Use natural mouth movement, visible lips, reaction shots, room tone and dialogue ducking. Dialogue schedule:
+- P2S02 Ahmed: الصوت ده… أنا عارفه!
+- P2S06 Ahmed: أنا رجعت هنا تاني؟
+- P2S11 Ahmed: إيه اللي بيحصل؟
+- P2S19 Ahmed: إنت مين؟
+- P2S21 Child: هو إحنا لما كبرنا… بقينا مبسوطين؟
+- P2S22 Ahmed: كبرنا… بس وحشنا زمان.
+S22 now contains Ahmed's spoken answer, not silence. S02 use medium close-up rather than extreme eye crop; S06 use three-quarter front rather than rear follow for visible speech; S11 and S19 frame lips clearly. S21 and S22 reserve natural dialogue timing; do not accelerate speech. If native lip sync is unavailable, stop and report or use approved sync workflow, never claim success. Recordings pending.
