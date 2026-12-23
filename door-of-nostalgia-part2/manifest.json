@@ -30,8 +30,10 @@
         "speaker": "Ahmed",
         "text": "الصوت ده… أنا عارفه!",
         "language": "Egyptian Arabic",
-        "recording_status": "pending",
-        "lip_sync_required": true
+        "recording_status": "owner-approved mastered; binary upload pending",
+        "lip_sync_required": true,
+        "duration_seconds": 1.6250208333333334,
+        "file": "Audio_Assets/Dialogue/P2S02_Ahmed.wav"
       }
     },
     {
@@ -81,8 +83,10 @@
         "speaker": "Ahmed",
         "text": "أنا رجعت هنا تاني؟",
         "language": "Egyptian Arabic",
-        "recording_status": "pending",
-        "lip_sync_required": true
+        "recording_status": "owner-approved mastered; binary upload pending",
+        "lip_sync_required": true,
+        "duration_seconds": 1.7,
+        "file": "Audio_Assets/Dialogue/P2S06_Ahmed.wav"
       }
     },
     {
@@ -143,8 +147,10 @@
         "speaker": "Ahmed",
         "text": "إيه اللي بيحصل؟",
         "language": "Egyptian Arabic",
-        "recording_status": "pending",
-        "lip_sync_required": true
+        "recording_status": "owner-approved mastered; binary upload pending",
+        "lip_sync_required": true,
+        "duration_seconds": 1.4,
+        "file": "Audio_Assets/Dialogue/P2S11_Ahmed.wav"
       }
     },
     {
@@ -238,8 +244,10 @@
         "speaker": "Ahmed",
         "text": "إنت مين؟",
         "language": "Egyptian Arabic",
-        "recording_status": "pending",
-        "lip_sync_required": true
+        "recording_status": "owner-approved mastered; binary upload pending",
+        "lip_sync_required": true,
+        "duration_seconds": 1.02,
+        "file": "Audio_Assets/Dialogue/P2S19_Ahmed.wav"
       }
     },
     {
@@ -285,8 +293,10 @@
         "speaker": "Ahmed",
         "text": "كبرنا… بس وحشنا زمان.",
         "language": "Egyptian Arabic",
-        "recording_status": "pending",
-        "lip_sync_required": true
+        "recording_status": "owner-approved mastered; binary upload pending",
+        "lip_sync_required": true,
+        "duration_seconds": 4.56,
+        "file": "Audio_Assets/Dialogue/P2S22_Ahmed.wav"
       }
     },
     {
@@ -301,5 +311,12 @@
       "status": "pending"
     }
   ],
-  "dialogue_revision": "\n\n## Dialogue revision — supersedes silent ending and conflicting instructions\nAhmed speaks in Egyptian Arabic using owner-recorded voice; child uses permission-cleared recording. Record before final lip sync; no voice cloning without separate approval. Preserve 23 shots and 90s target; adjust cut timing within runtime if natural speech needs more room. No subtitles baked in unless requested. Use natural mouth movement, visible lips, reaction shots, room tone and dialogue ducking. Dialogue schedule:\n- P2S02 Ahmed: الصوت ده… أنا عارفه!\n- P2S06 Ahmed: أنا رجعت هنا تاني؟\n- P2S11 Ahmed: إيه اللي بيحصل؟\n- P2S19 Ahmed: إنت مين؟\n- P2S21 Child: هو إحنا لما كبرنا… بقينا مبسوطين؟\n- P2S22 Ahmed: كبرنا… بس وحشنا زمان.\nS22 now contains Ahmed's spoken answer, not silence. S02 use medium close-up rather than extreme eye crop; S06 use three-quarter front rather than rear follow for visible speech; S11 and S19 frame lips clearly. S21 and S22 reserve natural dialogue timing; do not accelerate speech. If native lip sync is unavailable, stop and report or use approved sync workflow, never claim success. Recordings pending.\n"
+  "dialogue_revision": "\n\n## Dialogue revision — supersedes silent ending and conflicting instructions\nAhmed speaks in Egyptian Arabic using owner-recorded voice; child uses permission-cleared recording. Record before final lip sync; no voice cloning without separate approval. Preserve 23 shots and 90s target; adjust cut timing within runtime if natural speech needs more room. No subtitles baked in unless requested. Use natural mouth movement, visible lips, reaction shots, room tone and dialogue ducking. Dialogue schedule:\n- P2S02 Ahmed: الصوت ده… أنا عارفه!\n- P2S06 Ahmed: أنا رجعت هنا تاني؟\n- P2S11 Ahmed: إيه اللي بيحصل؟\n- P2S19 Ahmed: إنت مين؟\n- P2S21 Child: هو إحنا لما كبرنا… بقينا مبسوطين؟\n- P2S22 Ahmed: كبرنا… بس وحشنا زمان.\nS22 now contains Ahmed's spoken answer, not silence. S02 use medium close-up rather than extreme eye crop; S06 use three-quarter front rather than rear follow for visible speech; S11 and S19 frame lips clearly. S21 and S22 reserve natural dialogue timing; do not accelerate speech. If native lip sync is unavailable, stop and report or use approved sync workflow, never claim success. Recordings pending.\n",
+  "dialogue_delivery": {
+    "status": "approved locally; WAV files not yet uploaded",
+    "format": "mono WAV 48kHz PCM24",
+    "archive": "Part2_Dialogue_Master.zip",
+    "child_recording": "pending",
+    "timing": "Reserve at least 4.56 seconds for P2S22; borrow time from adjacent shots without speeding speech; retain 90s target."
+  }
 }
