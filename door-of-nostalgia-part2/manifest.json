@@ -1,0 +1,262 @@
+{
+  "target_seconds": 90,
+  "aspect_ratio": "9:16",
+  "native_target": "720x1280",
+  "fps": 24,
+  "model": "muse-video-2.0-par; verify actual model",
+  "shots": [
+    {
+      "id": "P2S01",
+      "start": 0,
+      "end": 4,
+      "generation_seconds": 4,
+      "title": "Book embrace",
+      "action": "Same final live trailer pose, book against chest; a faint child laugh interrupts stillness",
+      "camera": "85mm slow push",
+      "audio": "room tone, distant laugh",
+      "status": "pending"
+    },
+    {
+      "id": "P2S02",
+      "start": 4,
+      "end": 8,
+      "generation_seconds": 4,
+      "title": "Reaction",
+      "action": "Eyes drop toward book, restrained surprise, hands remain stable",
+      "camera": "85mm eye close-up",
+      "audio": "breath, silence",
+      "status": "pending"
+    },
+    {
+      "id": "P2S03",
+      "start": 8,
+      "end": 12,
+      "generation_seconds": 4,
+      "title": "Leather",
+      "action": "Thumb loosens cover; paper edges move naturally",
+      "camera": "85mm macro slide",
+      "audio": "leather creak",
+      "status": "pending"
+    },
+    {
+      "id": "P2S04",
+      "start": 12,
+      "end": 16,
+      "generation_seconds": 4,
+      "title": "Living page",
+      "action": "Open book reveals a realistic moving rural street within page boundaries",
+      "camera": "50mm overhead push",
+      "audio": "village sound J-cut",
+      "status": "pending"
+    },
+    {
+      "id": "P2S05",
+      "start": 16,
+      "end": 20,
+      "generation_seconds": 4,
+      "title": "Enter memory",
+      "action": "Camera approaches page until street fills frame; motivated match cut",
+      "camera": "28mm forward dolly",
+      "audio": "air swell",
+      "status": "pending"
+    },
+    {
+      "id": "P2S06",
+      "start": 20,
+      "end": 24,
+      "generation_seconds": 4,
+      "title": "Arrival",
+      "action": "Ahmed steps into warm Delta alley, same hoodie and book absent only after explicit cut showing it left on studio stand",
+      "camera": "35mm rear follow",
+      "audio": "dirt footsteps",
+      "status": "pending"
+    },
+    {
+      "id": "P2S07",
+      "start": 24,
+      "end": 28,
+      "generation_seconds": 4,
+      "title": "Marbles",
+      "action": "Children play marbles on dusty ground",
+      "camera": "50mm ground slide",
+      "audio": "glass clicks",
+      "status": "pending"
+    },
+    {
+      "id": "P2S08",
+      "start": 28,
+      "end": 32,
+      "generation_seconds": 4,
+      "title": "Bicycle",
+      "action": "Old bicycle passes foreground, Ahmed smiles softly",
+      "camera": "35mm side tracking",
+      "audio": "wheel rattle",
+      "status": "pending"
+    },
+    {
+      "id": "P2S09",
+      "start": 32,
+      "end": 36,
+      "generation_seconds": 4,
+      "title": "Ball",
+      "action": "Child kicks worn ball toward Ahmed",
+      "camera": "28mm low tracking",
+      "audio": "ball bounce",
+      "status": "pending"
+    },
+    {
+      "id": "P2S10",
+      "start": 36,
+      "end": 40,
+      "generation_seconds": 4,
+      "title": "Freeze",
+      "action": "Ball stops midair, children and dust freeze; Ahmed alone moves",
+      "camera": "35mm controlled arc",
+      "audio": "abrupt silence",
+      "status": "pending"
+    },
+    {
+      "id": "P2S11",
+      "start": 40,
+      "end": 44,
+      "generation_seconds": 4,
+      "title": "Frozen lane",
+      "action": "Ahmed examines suspended dust without touching anyone",
+      "camera": "35mm orbit",
+      "audio": "low pulse",
+      "status": "pending"
+    },
+    {
+      "id": "P2S12",
+      "start": 44,
+      "end": 48,
+      "generation_seconds": 4,
+      "title": "Water",
+      "action": "Water droplets hang beside a clay vessel, reflected in glasses",
+      "camera": "85mm macro rack focus",
+      "audio": "single ticking sound",
+      "status": "pending"
+    },
+    {
+      "id": "P2S13",
+      "start": 48,
+      "end": 52,
+      "generation_seconds": 4,
+      "title": "Fracture",
+      "action": "Wall becomes separated planar photographic layers, no injury or debris impact",
+      "camera": "28mm pullback",
+      "audio": "paper tearing swell",
+      "status": "pending"
+    },
+    {
+      "id": "P2S14",
+      "start": 52,
+      "end": 56,
+      "generation_seconds": 4,
+      "title": "Memory corridor",
+      "action": "Camera travels through layered photographs into living scenes",
+      "camera": "28mm forward tracking",
+      "audio": "rhythmic whooshes",
+      "status": "pending"
+    },
+    {
+      "id": "P2S15",
+      "start": 56,
+      "end": 60,
+      "generation_seconds": 4,
+      "title": "School memory",
+      "action": "Old school desk and chalkboard, brief authentic childhood vignette",
+      "camera": "35mm lateral slide",
+      "audio": "chalk and bell",
+      "status": "pending"
+    },
+    {
+      "id": "P2S16",
+      "start": 60,
+      "end": 64,
+      "generation_seconds": 4,
+      "title": "Home memory",
+      "action": "Warm family courtyard, hands setting tea, no identifiable invented relatives",
+      "camera": "50mm gentle push",
+      "audio": "cups and distant voices",
+      "status": "pending"
+    },
+    {
+      "id": "P2S17",
+      "start": 64,
+      "end": 68,
+      "generation_seconds": 4,
+      "title": "Time collision",
+      "action": "Cold studio and warm alley align through practical match cuts",
+      "camera": "35mm controlled arc",
+      "audio": "rising tonal tension",
+      "status": "pending"
+    },
+    {
+      "id": "P2S18",
+      "start": 68,
+      "end": 72,
+      "generation_seconds": 4,
+      "title": "Child reveal",
+      "action": "A boy stands at far end of quiet lane, face not yet visible",
+      "camera": "50mm slow push",
+      "audio": "pulse fades",
+      "status": "pending"
+    },
+    {
+      "id": "P2S19",
+      "start": 72,
+      "end": 76,
+      "generation_seconds": 4,
+      "title": "Approach",
+      "action": "Ahmed approaches, boy turns naturally",
+      "camera": "35mm over shoulder",
+      "audio": "footsteps",
+      "status": "pending"
+    },
+    {
+      "id": "P2S20",
+      "start": 76,
+      "end": 80,
+      "generation_seconds": 4,
+      "title": "Recognition",
+      "action": "Boy resembles younger Ahmed only if approved childhood reference exists; otherwise keep symbolic child",
+      "camera": "85mm shot reverse shot",
+      "audio": "silence",
+      "status": "pending"
+    },
+    {
+      "id": "P2S21",
+      "start": 80,
+      "end": 84,
+      "generation_seconds": 4,
+      "title": "Question",
+      "action": "Boy asks in Egyptian Arabic: هو إحنا لما كبرنا… بقينا مبسوطين؟",
+      "camera": "50mm eye level",
+      "audio": "original recorded child dialogue",
+      "status": "pending"
+    },
+    {
+      "id": "P2S22",
+      "start": 84,
+      "end": 88,
+      "generation_seconds": 4,
+      "title": "Answer withheld",
+      "action": "Ahmed holds gaze, restrained emotion, no spoken reply",
+      "camera": "85mm slow push",
+      "audio": "breath",
+      "status": "pending"
+    },
+    {
+      "id": "P2S23",
+      "start": 88,
+      "end": 90,
+      "generation_seconds": 4,
+      "title": "Return",
+      "action": "Match cut to book closing in studio; fade to official logo and title",
+      "camera": "50mm locked portrait",
+      "audio": "paper closure, silence",
+      "status": "pending"
+    }
+  ]
+}
