@@ -23,9 +23,16 @@
       "generation_seconds": 4,
       "title": "Reaction",
       "action": "Eyes drop toward book, restrained surprise, hands remain stable",
-      "camera": "85mm eye close-up",
-      "audio": "breath, silence",
-      "status": "pending"
+      "camera": "85mm medium close-up, lips visible",
+      "audio": "Owner-approved recorded dialogue plus breath, silence",
+      "status": "pending",
+      "dialogue": {
+        "speaker": "Ahmed",
+        "text": "الصوت ده… أنا عارفه!",
+        "language": "Egyptian Arabic",
+        "recording_status": "pending",
+        "lip_sync_required": true
+      }
     },
     {
       "id": "P2S03",
@@ -67,9 +74,16 @@
       "generation_seconds": 4,
       "title": "Arrival",
       "action": "Ahmed steps into warm Delta alley, same hoodie and book absent only after explicit cut showing it left on studio stand",
-      "camera": "35mm rear follow",
-      "audio": "dirt footsteps",
-      "status": "pending"
+      "camera": "35mm three-quarter front tracking, lips visible",
+      "audio": "Owner-approved recorded dialogue plus dirt footsteps",
+      "status": "pending",
+      "dialogue": {
+        "speaker": "Ahmed",
+        "text": "أنا رجعت هنا تاني؟",
+        "language": "Egyptian Arabic",
+        "recording_status": "pending",
+        "lip_sync_required": true
+      }
     },
     {
       "id": "P2S07",
@@ -122,9 +136,16 @@
       "generation_seconds": 4,
       "title": "Frozen lane",
       "action": "Ahmed examines suspended dust without touching anyone",
-      "camera": "35mm orbit",
-      "audio": "low pulse",
-      "status": "pending"
+      "camera": "35mm orbit; reframe to show lips during dialogue",
+      "audio": "Owner-approved recorded dialogue plus low pulse",
+      "status": "pending",
+      "dialogue": {
+        "speaker": "Ahmed",
+        "text": "إيه اللي بيحصل؟",
+        "language": "Egyptian Arabic",
+        "recording_status": "pending",
+        "lip_sync_required": true
+      }
     },
     {
       "id": "P2S12",
@@ -210,9 +231,16 @@
       "generation_seconds": 4,
       "title": "Approach",
       "action": "Ahmed approaches, boy turns naturally",
-      "camera": "35mm over shoulder",
-      "audio": "footsteps",
-      "status": "pending"
+      "camera": "35mm over shoulder; reframe to show lips during dialogue",
+      "audio": "Owner-approved recorded dialogue plus footsteps",
+      "status": "pending",
+      "dialogue": {
+        "speaker": "Ahmed",
+        "text": "إنت مين؟",
+        "language": "Egyptian Arabic",
+        "recording_status": "pending",
+        "lip_sync_required": true
+      }
     },
     {
       "id": "P2S20",
@@ -233,8 +261,15 @@
       "title": "Question",
       "action": "Boy asks in Egyptian Arabic: هو إحنا لما كبرنا… بقينا مبسوطين؟",
       "camera": "50mm eye level",
-      "audio": "original recorded child dialogue",
-      "status": "pending"
+      "audio": "Owner-approved recorded dialogue plus original recorded child dialogue",
+      "status": "pending",
+      "dialogue": {
+        "speaker": "Child",
+        "text": "هو إحنا لما كبرنا… بقينا مبسوطين؟",
+        "language": "Egyptian Arabic",
+        "recording_status": "pending",
+        "lip_sync_required": true
+      }
     },
     {
       "id": "P2S22",
@@ -242,10 +277,17 @@
       "end": 88,
       "generation_seconds": 4,
       "title": "Answer withheld",
-      "action": "Ahmed holds gaze, restrained emotion, no spoken reply",
+      "action": "Ahmed holds gaze, restrained emotion, speaks the approved answer naturally",
       "camera": "85mm slow push",
-      "audio": "breath",
-      "status": "pending"
+      "audio": "Owner-recorded answer, breath, room tone",
+      "status": "pending",
+      "dialogue": {
+        "speaker": "Ahmed",
+        "text": "كبرنا… بس وحشنا زمان.",
+        "language": "Egyptian Arabic",
+        "recording_status": "pending",
+        "lip_sync_required": true
+      }
     },
     {
       "id": "P2S23",
@@ -258,5 +300,6 @@
       "audio": "paper closure, silence",
       "status": "pending"
     }
-  ]
+  ],
+  "dialogue_revision": "\n\n## Dialogue revision — supersedes silent ending and conflicting instructions\nAhmed speaks in Egyptian Arabic using owner-recorded voice; child uses permission-cleared recording. Record before final lip sync; no voice cloning without separate approval. Preserve 23 shots and 90s target; adjust cut timing within runtime if natural speech needs more room. No subtitles baked in unless requested. Use natural mouth movement, visible lips, reaction shots, room tone and dialogue ducking. Dialogue schedule:\n- P2S02 Ahmed: الصوت ده… أنا عارفه!\n- P2S06 Ahmed: أنا رجعت هنا تاني؟\n- P2S11 Ahmed: إيه اللي بيحصل؟\n- P2S19 Ahmed: إنت مين؟\n- P2S21 Child: هو إحنا لما كبرنا… بقينا مبسوطين؟\n- P2S22 Ahmed: كبرنا… بس وحشنا زمان.\nS22 now contains Ahmed's spoken answer, not silence. S02 use medium close-up rather than extreme eye crop; S06 use three-quarter front rather than rear follow for visible speech; S11 and S19 frame lips clearly. S21 and S22 reserve natural dialogue timing; do not accelerate speech. If native lip sync is unavailable, stop and report or use approved sync workflow, never claim success. Recordings pending.\n"
 }
